@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.font-heading {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', 'Montserrat', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Outlined / Stroke text effect exactly like Meridian Tech header & titles */
+.text-stroke-white {
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.85);
+  color: transparent;
+}
+
+.text-stroke-dark {
+  -webkit-text-stroke: 1.5px #0f2b48;
+  color: transparent;
+}
+
+.text-stroke-cyan {
+  -webkit-text-stroke: 1.5px #00a3e0;
+  color: transparent;
+}
+
+/* Topographic Contour Lines Overlay Generator */
+.bg-topo-dark {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='800' viewBox='0 0 800 800'%3E%3Cpath d='M100 200 C 150 120, 250 140, 350 220 C 450 300, 600 250, 700 150 M50 350 C 180 280, 280 400, 420 320 C 560 240, 680 380, 780 300 M80 520 C 220 440, 320 580, 500 480 C 640 400, 720 560, 780 500 M120 700 C 260 620, 380 720, 540 640 C 680 560, 740 680, 790 620' stroke='rgba(255, 255, 255, 0.07)' stroke-width='1.5' fill='none' stroke-dasharray='none'/%3E%3Cpath d='M140 180 C 200 100, 280 120, 380 200 C 480 280, 580 220, 720 120 M70 320 C 200 250, 300 370, 440 290 C 580 210, 660 350, 760 270 M100 490 C 240 410, 340 550, 520 450 C 660 370, 700 530, 760 470' stroke='rgba(255, 255, 255, 0.04)' stroke-width='1' fill='none'/%3E%3C/svg%3E");
+}
+
+.bg-topo-light {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='800' viewBox='0 0 800 800'%3E%3Cpath d='M100 200 C 150 120, 250 140, 350 220 C 450 300, 600 250, 700 150 M50 350 C 180 280, 280 400, 420 320 C 560 240, 680 380, 780 300 M80 520 C 220 440, 320 580, 500 480 C 640 400, 720 560, 780 500 M120 700 C 260 620, 380 720, 540 640 C 680 560, 740 680, 790 620' stroke='rgba(15, 43, 72, 0.05)' stroke-width='1.5' fill='none'/%3E%3Cpath d='M140 180 C 200 100, 280 120, 380 200 C 480 280, 580 220, 720 120 M70 320 C 200 250, 300 370, 440 290 C 580 210, 660 350, 760 270' stroke='rgba(15, 43, 72, 0.03)' stroke-width='1' fill='none'/%3E%3C/svg%3E");
+}
+
+/* Diagonal slant clip */
+.clip-diagonal {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 4vw), 0 100%);
+}
+
+.clip-diagonal-reverse {
+  clip-path: polygon(0 4vw, 100% 0, 100% 100%, 0 100%);
+}

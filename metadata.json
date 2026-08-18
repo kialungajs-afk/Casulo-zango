@@ -1,0 +1,6 @@
+{
+  "name": "Centro de Formação Casulo",
+  "description": "Portal e website oficial do Centro de Formação Casulo do Zango, replicando a arquitetura visual moderna inspirada no Meridian Tech com dados de formação, valores, números de impacto, cursos e polos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
